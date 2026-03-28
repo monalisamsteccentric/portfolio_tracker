@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FinBoom Tracker</title>
+    <meta
+      name="description"
+      content="Standalone FinBoom Tracker app export."
+    />
+    <meta name="author" content="Lovable Export" />
+    <meta property="og:title" content="FinBoom Tracker" />
+    <meta
+      property="og:description"
+      content="Standalone FinBoom Tracker app export."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="./headfile.js"></script>
+    <link rel="stylesheet" crossorigin href="./styles.css" />
+    <style>
+      [role="dialog"] {
+        box-sizing: border-box;
+        width: min(56rem, calc(100vw - 2rem)) !important;
+        max-width: calc(100vw - 2rem) !important;
+        overflow-x: hidden;
+      }
+
+      [role="dialog"] * {
+        min-width: 0;
+      }
+
+      [role="dialog"] code,
+      [role="dialog"] pre,
+      [role="dialog"] .font-mono {
+        white-space: pre-wrap !important;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+
+      [role="dialog"] .flex.justify-end {
+        flex-wrap: wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./file.js"></script>
+  </body>
+  </html>
